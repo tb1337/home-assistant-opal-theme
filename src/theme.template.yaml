@@ -32,7 +32,8 @@ ${name}:
     }
     .edit-icon {
       color: var(--primary-color) !important;
-      /* A disabled arrow (first or last view) stays visible, faint. */
+      /* The view's drag handle (2026.12) and move arrows; a disabled arrow (first or last
+         view) stays visible, faint. Since 2026.12 the arrows show only on keyboard focus. */
       --ha-color-on-disabled-quiet: color-mix(in srgb, var(--app-header-edit-text-color) 35%, transparent);
     }
     /* Visible views full, hidden views and subviews faint (with the tab's own 0.5: 0.25). */

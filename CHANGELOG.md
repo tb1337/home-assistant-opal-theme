@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.6 (2026-12-14)
+
+- Checked against Home Assistant 2026.12: every variable Opal sets is still read, nothing
+  changes in the theme. The new drag handle on a view tab while editing a dashboard takes
+  the theme's colour, like the other edit controls.
+
 ## 1.1.5 (2026-11-27)
 
 - Editing a dashboard: the header is tinted with the theme's colour and its title, buttons
