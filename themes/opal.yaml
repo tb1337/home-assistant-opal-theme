@@ -154,7 +154,6 @@ Opal:
       sidebar-background-color: "rgba(245, 247, 253, 0.5)"
       sidebar-text-color: "#334155"
       sidebar-icon-color: "#475569"
-      sidebar-selected-text-color: "#0F172A"
       sidebar-selected-icon-color: "#4F6BED"
       sidebar-menu-button-text-color: "#0F172A"
 
@@ -175,14 +174,11 @@ Opal:
       ha-color-form-background-disabled: "rgba(15, 23, 42, 0.03)"
       ha-color-border-neutral-loud: "rgba(15, 23, 42, 0.30)"
       input-fill-color: "rgba(15, 23, 42, 0.05)"
-      input-ink-color: "#0F172A"
       input-label-ink-color: "#475569"
       input-idle-line-color: "rgba(15, 23, 42, 0.30)"
-      input-hover-line-color: "rgba(15, 23, 42, 0.55)"
       input-dropdown-icon-color: "#475569"
 
       # Sliders (switches follow the ha-color-primary-* palette above)
-      slider-color: "#4F6BED"
       slider-track-color: "rgba(15, 23, 42, 0.12)"
 
       # Tables and lists
@@ -256,7 +252,6 @@ Opal:
       sidebar-background-color: "rgba(11, 16, 34, 0.5)"
       sidebar-text-color: "rgba(255, 255, 255, 0.78)"
       sidebar-icon-color: "rgba(255, 255, 255, 0.70)"
-      sidebar-selected-text-color: "#FFFFFF"
       sidebar-selected-icon-color: "#7C9CFF"
       sidebar-menu-button-text-color: "rgba(255, 255, 255, 0.92)"
 
@@ -277,16 +272,12 @@ Opal:
       ha-color-form-background-disabled: "rgba(255, 255, 255, 0.03)"
       ha-color-border-neutral-loud: "rgba(255, 255, 255, 0.28)"
       input-fill-color: "rgba(255, 255, 255, 0.07)"
-      input-disabled-fill-color: "rgba(255, 255, 255, 0.03)"
-      input-ink-color: "rgba(255, 255, 255, 0.92)"
       input-label-ink-color: "rgba(255, 255, 255, 0.66)"
       input-idle-line-color: "rgba(255, 255, 255, 0.30)"
-      input-hover-line-color: "rgba(255, 255, 255, 0.55)"
       input-dropdown-icon-color: "rgba(255, 255, 255, 0.70)"
       code-editor-background-color: "#0B1022"
 
       # Sliders (switches follow the ha-color-primary-* palette above)
-      slider-color: "#7C9CFF"
       slider-track-color: "rgba(255, 255, 255, 0.15)"
 
       # Tables and lists
@@ -451,7 +442,6 @@ Opal Emerald:
       sidebar-background-color: "rgba(242, 249, 246, 0.5)"
       sidebar-text-color: "#334155"
       sidebar-icon-color: "#475569"
-      sidebar-selected-text-color: "#0F172A"
       sidebar-selected-icon-color: "#047857"
       sidebar-menu-button-text-color: "#0F172A"
 
@@ -472,14 +462,11 @@ Opal Emerald:
       ha-color-form-background-disabled: "rgba(15, 23, 42, 0.03)"
       ha-color-border-neutral-loud: "rgba(15, 23, 42, 0.30)"
       input-fill-color: "rgba(15, 23, 42, 0.05)"
-      input-ink-color: "#0F172A"
       input-label-ink-color: "#475569"
       input-idle-line-color: "rgba(15, 23, 42, 0.30)"
-      input-hover-line-color: "rgba(15, 23, 42, 0.55)"
       input-dropdown-icon-color: "#475569"
 
       # Sliders (switches follow the ha-color-primary-* palette above)
-      slider-color: "#047857"
       slider-track-color: "rgba(15, 23, 42, 0.12)"
 
       # Tables and lists
@@ -553,7 +540,6 @@ Opal Emerald:
       sidebar-background-color: "rgba(0, 22, 14, 0.5)"
       sidebar-text-color: "rgba(255, 255, 255, 0.78)"
       sidebar-icon-color: "rgba(255, 255, 255, 0.70)"
-      sidebar-selected-text-color: "#FFFFFF"
       sidebar-selected-icon-color: "#34D399"
       sidebar-menu-button-text-color: "rgba(255, 255, 255, 0.92)"
 
@@ -574,16 +560,12 @@ Opal Emerald:
       ha-color-form-background-disabled: "rgba(255, 255, 255, 0.03)"
       ha-color-border-neutral-loud: "rgba(255, 255, 255, 0.28)"
       input-fill-color: "rgba(255, 255, 255, 0.07)"
-      input-disabled-fill-color: "rgba(255, 255, 255, 0.03)"
-      input-ink-color: "rgba(255, 255, 255, 0.92)"
       input-label-ink-color: "rgba(255, 255, 255, 0.66)"
       input-idle-line-color: "rgba(255, 255, 255, 0.30)"
-      input-hover-line-color: "rgba(255, 255, 255, 0.55)"
       input-dropdown-icon-color: "rgba(255, 255, 255, 0.70)"
       code-editor-background-color: "#00160E"
 
       # Sliders (switches follow the ha-color-primary-* palette above)
-      slider-color: "#34D399"
       slider-track-color: "rgba(255, 255, 255, 0.15)"
 
       # Tables and lists
@@ -748,7 +730,6 @@ Opal Amethyst:
       sidebar-background-color: "rgba(247, 246, 252, 0.5)"
       sidebar-text-color: "#334155"
       sidebar-icon-color: "#475569"
-      sidebar-selected-text-color: "#0F172A"
       sidebar-selected-icon-color: "#6D28D9"
       sidebar-menu-button-text-color: "#0F172A"
 
@@ -769,14 +750,11 @@ Opal Amethyst:
       ha-color-form-background-disabled: "rgba(15, 23, 42, 0.03)"
       ha-color-border-neutral-loud: "rgba(15, 23, 42, 0.30)"
       input-fill-color: "rgba(15, 23, 42, 0.05)"
-      input-ink-color: "#0F172A"
       input-label-ink-color: "#475569"
       input-idle-line-color: "rgba(15, 23, 42, 0.30)"
-      input-hover-line-color: "rgba(15, 23, 42, 0.55)"
       input-dropdown-icon-color: "#475569"
 
       # Sliders (switches follow the ha-color-primary-* palette above)
-      slider-color: "#6D28D9"
       slider-track-color: "rgba(15, 23, 42, 0.12)"
 
       # Tables and lists
@@ -850,7 +828,6 @@ Opal Amethyst:
       sidebar-background-color: "rgba(18, 14, 32, 0.5)"
       sidebar-text-color: "rgba(255, 255, 255, 0.78)"
       sidebar-icon-color: "rgba(255, 255, 255, 0.70)"
-      sidebar-selected-text-color: "#FFFFFF"
       sidebar-selected-icon-color: "#A78BFA"
       sidebar-menu-button-text-color: "rgba(255, 255, 255, 0.92)"
 
@@ -871,16 +848,12 @@ Opal Amethyst:
       ha-color-form-background-disabled: "rgba(255, 255, 255, 0.03)"
       ha-color-border-neutral-loud: "rgba(255, 255, 255, 0.28)"
       input-fill-color: "rgba(255, 255, 255, 0.07)"
-      input-disabled-fill-color: "rgba(255, 255, 255, 0.03)"
-      input-ink-color: "rgba(255, 255, 255, 0.92)"
       input-label-ink-color: "rgba(255, 255, 255, 0.66)"
       input-idle-line-color: "rgba(255, 255, 255, 0.30)"
-      input-hover-line-color: "rgba(255, 255, 255, 0.55)"
       input-dropdown-icon-color: "rgba(255, 255, 255, 0.70)"
       code-editor-background-color: "#120E20"
 
       # Sliders (switches follow the ha-color-primary-* palette above)
-      slider-color: "#A78BFA"
       slider-track-color: "rgba(255, 255, 255, 0.15)"
 
       # Tables and lists
@@ -1045,7 +1018,6 @@ Opal Aquamarine:
       sidebar-background-color: "rgba(242, 249, 251, 0.5)"
       sidebar-text-color: "#334155"
       sidebar-icon-color: "#475569"
-      sidebar-selected-text-color: "#0F172A"
       sidebar-selected-icon-color: "#0E7490"
       sidebar-menu-button-text-color: "#0F172A"
 
@@ -1066,14 +1038,11 @@ Opal Aquamarine:
       ha-color-form-background-disabled: "rgba(15, 23, 42, 0.03)"
       ha-color-border-neutral-loud: "rgba(15, 23, 42, 0.30)"
       input-fill-color: "rgba(15, 23, 42, 0.05)"
-      input-ink-color: "#0F172A"
       input-label-ink-color: "#475569"
       input-idle-line-color: "rgba(15, 23, 42, 0.30)"
-      input-hover-line-color: "rgba(15, 23, 42, 0.55)"
       input-dropdown-icon-color: "#475569"
 
       # Sliders (switches follow the ha-color-primary-* palette above)
-      slider-color: "#0E7490"
       slider-track-color: "rgba(15, 23, 42, 0.12)"
 
       # Tables and lists
@@ -1147,7 +1116,6 @@ Opal Aquamarine:
       sidebar-background-color: "rgba(0, 20, 28, 0.5)"
       sidebar-text-color: "rgba(255, 255, 255, 0.78)"
       sidebar-icon-color: "rgba(255, 255, 255, 0.70)"
-      sidebar-selected-text-color: "#FFFFFF"
       sidebar-selected-icon-color: "#67E8F9"
       sidebar-menu-button-text-color: "rgba(255, 255, 255, 0.92)"
 
@@ -1168,16 +1136,12 @@ Opal Aquamarine:
       ha-color-form-background-disabled: "rgba(255, 255, 255, 0.03)"
       ha-color-border-neutral-loud: "rgba(255, 255, 255, 0.28)"
       input-fill-color: "rgba(255, 255, 255, 0.07)"
-      input-disabled-fill-color: "rgba(255, 255, 255, 0.03)"
-      input-ink-color: "rgba(255, 255, 255, 0.92)"
       input-label-ink-color: "rgba(255, 255, 255, 0.66)"
       input-idle-line-color: "rgba(255, 255, 255, 0.30)"
-      input-hover-line-color: "rgba(255, 255, 255, 0.55)"
       input-dropdown-icon-color: "rgba(255, 255, 255, 0.70)"
       code-editor-background-color: "#00141C"
 
       # Sliders (switches follow the ha-color-primary-* palette above)
-      slider-color: "#67E8F9"
       slider-track-color: "rgba(255, 255, 255, 0.15)"
 
       # Tables and lists
@@ -1342,7 +1306,6 @@ Opal Tourmaline:
       sidebar-background-color: "rgba(253, 245, 246, 0.5)"
       sidebar-text-color: "#334155"
       sidebar-icon-color: "#475569"
-      sidebar-selected-text-color: "#0F172A"
       sidebar-selected-icon-color: "#BE185D"
       sidebar-menu-button-text-color: "#0F172A"
 
@@ -1363,14 +1326,11 @@ Opal Tourmaline:
       ha-color-form-background-disabled: "rgba(15, 23, 42, 0.03)"
       ha-color-border-neutral-loud: "rgba(15, 23, 42, 0.30)"
       input-fill-color: "rgba(15, 23, 42, 0.05)"
-      input-ink-color: "#0F172A"
       input-label-ink-color: "#475569"
       input-idle-line-color: "rgba(15, 23, 42, 0.30)"
-      input-hover-line-color: "rgba(15, 23, 42, 0.55)"
       input-dropdown-icon-color: "#475569"
 
       # Sliders (switches follow the ha-color-primary-* palette above)
-      slider-color: "#BE185D"
       slider-track-color: "rgba(15, 23, 42, 0.12)"
 
       # Tables and lists
@@ -1444,7 +1404,6 @@ Opal Tourmaline:
       sidebar-background-color: "rgba(31, 9, 15, 0.5)"
       sidebar-text-color: "rgba(255, 255, 255, 0.78)"
       sidebar-icon-color: "rgba(255, 255, 255, 0.70)"
-      sidebar-selected-text-color: "#FFFFFF"
       sidebar-selected-icon-color: "#F472B6"
       sidebar-menu-button-text-color: "rgba(255, 255, 255, 0.92)"
 
@@ -1465,16 +1424,12 @@ Opal Tourmaline:
       ha-color-form-background-disabled: "rgba(255, 255, 255, 0.03)"
       ha-color-border-neutral-loud: "rgba(255, 255, 255, 0.28)"
       input-fill-color: "rgba(255, 255, 255, 0.07)"
-      input-disabled-fill-color: "rgba(255, 255, 255, 0.03)"
-      input-ink-color: "rgba(255, 255, 255, 0.92)"
       input-label-ink-color: "rgba(255, 255, 255, 0.66)"
       input-idle-line-color: "rgba(255, 255, 255, 0.30)"
-      input-hover-line-color: "rgba(255, 255, 255, 0.55)"
       input-dropdown-icon-color: "rgba(255, 255, 255, 0.70)"
       code-editor-background-color: "#1F090F"
 
       # Sliders (switches follow the ha-color-primary-* palette above)
-      slider-color: "#F472B6"
       slider-track-color: "rgba(255, 255, 255, 0.15)"
 
       # Tables and lists
@@ -1639,7 +1594,6 @@ Opal Onyx:
       sidebar-background-color: "rgba(246, 247, 249, 0.5)"
       sidebar-text-color: "#334155"
       sidebar-icon-color: "#475569"
-      sidebar-selected-text-color: "#0F172A"
       sidebar-selected-icon-color: "#334155"
       sidebar-menu-button-text-color: "#0F172A"
 
@@ -1660,14 +1614,11 @@ Opal Onyx:
       ha-color-form-background-disabled: "rgba(15, 23, 42, 0.03)"
       ha-color-border-neutral-loud: "rgba(15, 23, 42, 0.30)"
       input-fill-color: "rgba(15, 23, 42, 0.05)"
-      input-ink-color: "#0F172A"
       input-label-ink-color: "#475569"
       input-idle-line-color: "rgba(15, 23, 42, 0.30)"
-      input-hover-line-color: "rgba(15, 23, 42, 0.55)"
       input-dropdown-icon-color: "#475569"
 
       # Sliders (switches follow the ha-color-primary-* palette above)
-      slider-color: "#334155"
       slider-track-color: "rgba(15, 23, 42, 0.12)"
 
       # Tables and lists
@@ -1741,7 +1692,6 @@ Opal Onyx:
       sidebar-background-color: "rgba(14, 18, 22, 0.5)"
       sidebar-text-color: "rgba(255, 255, 255, 0.78)"
       sidebar-icon-color: "rgba(255, 255, 255, 0.70)"
-      sidebar-selected-text-color: "#FFFFFF"
       sidebar-selected-icon-color: "#CBD5E1"
       sidebar-menu-button-text-color: "rgba(255, 255, 255, 0.92)"
 
@@ -1762,16 +1712,12 @@ Opal Onyx:
       ha-color-form-background-disabled: "rgba(255, 255, 255, 0.03)"
       ha-color-border-neutral-loud: "rgba(255, 255, 255, 0.28)"
       input-fill-color: "rgba(255, 255, 255, 0.07)"
-      input-disabled-fill-color: "rgba(255, 255, 255, 0.03)"
-      input-ink-color: "rgba(255, 255, 255, 0.92)"
       input-label-ink-color: "rgba(255, 255, 255, 0.66)"
       input-idle-line-color: "rgba(255, 255, 255, 0.30)"
-      input-hover-line-color: "rgba(255, 255, 255, 0.55)"
       input-dropdown-icon-color: "rgba(255, 255, 255, 0.70)"
       code-editor-background-color: "#0E1216"
 
       # Sliders (switches follow the ha-color-primary-* palette above)
-      slider-color: "#CBD5E1"
       slider-track-color: "rgba(255, 255, 255, 0.15)"
 
       # Tables and lists

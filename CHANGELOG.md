@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.1.7 (2026-12-24)
+
+- Checked against Home Assistant 2026.12.3: nothing changes in the look.
+- Removed five variables Home Assistant no longer reads: `slider-color`,
+  `sidebar-selected-text-color`, `input-ink-color`, `input-hover-line-color` and
+  `input-disabled-fill-color`.
+
 ## 1.1.6 (2026-12-14)
 
 - Checked against Home Assistant 2026.12: every variable Opal sets is still read, nothing

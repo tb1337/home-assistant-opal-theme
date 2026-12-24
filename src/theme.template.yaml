@@ -146,7 +146,6 @@ ${name}:
       sidebar-background-color: "rgba(${l_sidebar_rgb}, 0.5)"
       sidebar-text-color: "#334155"
       sidebar-icon-color: "#475569"
-      sidebar-selected-text-color: "#0F172A"
       sidebar-selected-icon-color: "${l_primary}"
       sidebar-menu-button-text-color: "#0F172A"
 
@@ -167,14 +166,11 @@ ${name}:
       ha-color-form-background-disabled: "rgba(15, 23, 42, 0.03)"
       ha-color-border-neutral-loud: "rgba(15, 23, 42, 0.30)"
       input-fill-color: "rgba(15, 23, 42, 0.05)"
-      input-ink-color: "#0F172A"
       input-label-ink-color: "#475569"
       input-idle-line-color: "rgba(15, 23, 42, 0.30)"
-      input-hover-line-color: "rgba(15, 23, 42, 0.55)"
       input-dropdown-icon-color: "#475569"
 
       # Sliders (switches follow the ha-color-primary-* palette above)
-      slider-color: "${l_primary}"
       slider-track-color: "rgba(15, 23, 42, 0.12)"
 
       # Tables and lists
@@ -248,7 +244,6 @@ ${name}:
       sidebar-background-color: "rgba(${d_sidebar_rgb}, 0.5)"
       sidebar-text-color: "rgba(255, 255, 255, 0.78)"
       sidebar-icon-color: "rgba(255, 255, 255, 0.70)"
-      sidebar-selected-text-color: "#FFFFFF"
       sidebar-selected-icon-color: "${d_primary}"
       sidebar-menu-button-text-color: "rgba(255, 255, 255, 0.92)"
 
@@ -269,16 +264,12 @@ ${name}:
       ha-color-form-background-disabled: "rgba(255, 255, 255, 0.03)"
       ha-color-border-neutral-loud: "rgba(255, 255, 255, 0.28)"
       input-fill-color: "rgba(255, 255, 255, 0.07)"
-      input-disabled-fill-color: "rgba(255, 255, 255, 0.03)"
-      input-ink-color: "rgba(255, 255, 255, 0.92)"
       input-label-ink-color: "rgba(255, 255, 255, 0.66)"
       input-idle-line-color: "rgba(255, 255, 255, 0.30)"
-      input-hover-line-color: "rgba(255, 255, 255, 0.55)"
       input-dropdown-icon-color: "rgba(255, 255, 255, 0.70)"
       code-editor-background-color: "${d_code}"
 
       # Sliders (switches follow the ha-color-primary-* palette above)
-      slider-color: "${d_primary}"
       slider-track-color: "rgba(255, 255, 255, 0.15)"
 
       # Tables and lists
